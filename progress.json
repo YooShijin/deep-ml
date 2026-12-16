@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-14T23:49:16.333Z",
+  "generated_at": "2026-12-16T21:28:29.001Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -258,6 +258,19 @@
       "path": "problems/0014-linear-regression-using-normal-equation",
       "first_solved_at": "2026-11-14T23:49:15.482Z",
       "last_pushed_at": "2026-11-14T23:49:15.482Z",
+      "language": "python",
+      "lines": 8
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-16T21:28:28.305Z",
+      "last_pushed_at": "2026-12-16T21:28:28.305Z",
       "language": "python",
       "lines": 8
     }
